@@ -363,6 +363,13 @@ footer{padding:34px 0 100px;font-size:12px;color:#6B6B6B;text-align:center;line-
 /* v13: drawn arrow in buttons */
 .btn i svg{display:block;width:48%;height:48%;transition:transform .15s}
 .btn:hover i svg{transform:translateX(2px)}
+
+/* v14: invite step + 7 days spacing */
+.invnote{display:none;margin:-6px 0 14px;font-size:15px;font-weight:600;color:var(--ink);background:#EAF5FF;border:1.5px solid var(--lb);border-radius:12px;padding:10px 14px}
+.q.inv .opts button{background:var(--lb);border-color:var(--lb);font-weight:700;text-align:center}
+.q.inv .opts button:hover{background:#A9D6FF;border-color:#A9D6FF}
+.mbg .huge{padding-bottom:.16em}
+.dark .apply .invnote{color:#0A0A0A}
 </style>
 </head>
 <body>
@@ -527,9 +534,11 @@ footer{padding:34px 0 100px;font-size:12px;color:#6B6B6B;text-align:center;line-
         <button data-v="no">Under $10k a month</button><button data-v="ok">$10k to $30k a month</button><button data-v="ok">$30k to $100k a month</button><button data-v="ok">$100k+ a month</button></div></div>
       <div class="q" data-q="2"><h3>What's your typical deal size?</h3><p class="hint">What one client pays you.</p><div class="opts">
         <button data-v="no">Under $5k</button><button data-v="ok">$5k to $10k</button><button data-v="ok">$10k to $50k</button><button data-v="ok">$50k+</button></div></div>
-      <div class="q" data-q="3"><h3>Are you the owner or a decision maker?</h3><p class="hint">We work directly with founders.</p><div class="opts">
-        <button data-v="ok">Yes, I'm the founder or a partner</button><button data-v="ok">I'm a decision maker on this</button><button data-v="no">No, I'm researching for someone else</button></div></div>
-      <div class="q cal" data-q="4"><h3 style="margin-bottom:14px">You're a fit. Pick a time.</h3><iframe data-src="https://api.leadconnectorhq.com/widget/bookings/timi-merivirta-calendar" title="Book a call with Timi"></iframe></div>
+      <div class="q" data-q="3"><h3>Who has to say yes before you start?</h3><p class="hint">Count everyone. A co-founder, a partner, a board, a CFO.</p><div class="opts">
+        <button data-v="ok">Only me</button><button data-v="inv">Me and a co-founder or partner</button><button data-v="inv">Me and my team or board</button><button data-v="inv">Someone else makes the final call</button></div></div>
+      <div class="q inv" data-q="5"><h3>Bring them on the call.</h3><p class="hint">Everyone who has to say yes needs to hear the plan first-hand. Pick a time that works for all of you, then forward them the calendar invite.</p><div class="opts">
+        <button data-v="go">Got it, I'll invite them</button></div></div>
+      <div class="q cal" data-q="4"><h3 style="margin-bottom:14px">You're a fit. Pick a time.</h3><p class="invnote">After you book, forward the invite to everyone who has to say yes.</p><iframe data-src="https://api.leadconnectorhq.com/widget/bookings/timi-merivirta-calendar" title="Book a call with Timi"></iframe></div>
       <div class="q nofit" data-q="0"><h3>We're probably not the right fit yet.</h3><p>We only work with B2B founders doing $10k+ a month and selling deals big enough for a sales call. If that changes, come back. We'd love to talk then.</p></div>
       <div class="meta"><span>✓ 30 minutes</span><span>✓ Your plan, not a pitch deck</span><span>✓ 3 new clients a month</span></div>
     </div>
@@ -563,12 +572,15 @@ footer{padding:34px 0 100px;font-size:12px;color:#6B6B6B;text-align:center;line-
 
 <script>
 (function(){
-  var qa=document.getElementById('qa'),qs=qa.querySelectorAll('.q'),bars=qa.querySelectorAll('.prog i'),meta=qa.querySelector('.meta');
+  var qa=document.getElementById('qa'),qs=qa.querySelectorAll('.q'),bars=qa.querySelectorAll('.prog i'),meta=qa.querySelector('.meta'),inv=false;
   function show(n){qs.forEach(function(q){q.classList.toggle('on',q.dataset.q==String(n))});bars.forEach(function(b,i){b.classList.toggle('on',n>i)});
-    if(n===4){var f=qa.querySelector('.cal iframe');if(!f.getAttribute('src'))f.src=f.dataset.src;meta.style.display='none'}
+    if(n===4){var f=qa.querySelector('.cal iframe');if(!f.getAttribute('src'))f.src=f.dataset.src;meta.style.display='none';
+      if(inv){qa.querySelector('.cal h3').textContent='Pick a time that works for all of you.';qa.querySelector('.invnote').style.display='block'}}
     if(n===0){qa.querySelector('.prog').style.display='none'}}
   qa.querySelectorAll('.opts button').forEach(function(b){b.addEventListener('click',function(){
     if(b.dataset.v==='no'){show(0);return}
+    if(b.dataset.v==='inv'){inv=true;show(5);return}
+    if(b.dataset.v==='go'){show(4);return}
     show(+b.closest('.q').dataset.q+1)})});
 })();
 </script>
