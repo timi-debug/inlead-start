@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="We fill your calendar with B2B buyers who can pay $10k+, just from LinkedIn content and DMs. Done for you. 7-day money-back guarantee.">
+<meta name="description" content="We fill your calendar with B2B buyers who will pay you $10k+, just by using LinkedIn content and outreach. 100% done for you. 7-day money-back guarantee.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://start.inleadagency.com/">
-<meta property="og:title" content="We fill your calendar with B2B buyers who can pay $10k+">
-<meta property="og:description" content="Just from LinkedIn content and DMs. Done for you. 7-day money-back guarantee, no questions asked.">
+<meta property="og:title" content="We fill your calendar with B2B buyers who will pay you $10k+">
+<meta property="og:description" content="Just by using LinkedIn content and outreach. 100% done for you. 7-day money-back guarantee, no questions asked.">
 <meta property="og:image" content="https://start.inleadagency.com/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-weight='800' font-size='38' text-anchor='middle' fill='%238CC8FF'%3Ein%3C/text%3E%3C/svg%3E">
@@ -274,25 +274,66 @@ footer{padding:34px 0 100px;font-size:12px;color:#6B6B6B;text-align:center;line-
   section{padding:72px 0}
   .mbg{padding:80px 0}
 }
+
+/* v8: easier headline, higher hero, light stats, staged included */
+.hero.light{padding:30px 0 8px}
+.hero.light h1{font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:clamp(31px,4.7vw,58px);font-weight:700;letter-spacing:-.022em;line-height:1.22;word-spacing:.02em;max-width:1000px}
+.hero.light .sub{font-size:clamp(18px,2.1vw,23px);margin-top:18px;color:#3A3A3A}.hero.light .sub b{color:var(--ink);font-weight:700}
+.stats2{margin:44px auto 0;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:22px;background:#fff;overflow:hidden;text-align:left;box-shadow:0 24px 48px -36px rgba(10,10,10,.35)}
+.stats2>div{position:relative;padding:24px 26px 26px;border-right:1px solid var(--line)}
+.stats2>div:last-child{border-right:0}
+.stats2>div::before{content:"";position:absolute;left:26px;top:0;width:30px;height:3px;border-radius:0 0 3px 3px;background:var(--lb)}
+.stats2 .src{height:30px;display:flex;align-items:center;margin-bottom:16px}
+.stats2 .src img{height:22px;width:auto;display:block}
+.stats2 .ic{width:30px;height:30px;border-radius:50%;background:var(--lbt);display:grid;place-items:center}.stats2 .ic svg{width:17px;height:17px}
+.stats2 .num{display:block;font-size:44px;font-weight:700;letter-spacing:-.04em;line-height:1;color:var(--ink)}
+.stats2 small{display:block;margin-top:10px;font-size:14.5px;color:var(--mute);line-height:1.4}
+.inc2{margin-top:44px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.stage{border:1px solid var(--line);border-radius:22px;padding:12px 12px 24px;background:#fff}
+.stage .mock{height:196px;border-radius:14px;background:var(--lbt);display:grid;place-items:center;overflow:hidden}
+.stage h3{display:flex;align-items:center;gap:10px;margin:20px 12px 0;font-size:22px;letter-spacing:-.03em;line-height:1.2}
+.stage h3 span{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;display:inline-grid;place-items:center;letter-spacing:0}
+.stage ul{list-style:none;margin:16px 12px 0;display:grid;gap:11px}
+.stage li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;font-weight:600;line-height:1.35}
+.stage li::before{content:"";flex:none;width:20px;height:20px;margin-top:0;border-radius:50%;background:var(--lb) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.5 12.5l4 4L18.5 7.5' fill='none' stroke='%230A0A0A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.mock i{font-style:normal;display:block}
+.mock .sk{height:6px;border-radius:3px;background:#E3E3E3;margin-top:6px}.mock .sk.s{width:62%}
+.post,.calm{width:80%;max-width:280px;background:#fff;border-radius:12px;padding:12px;box-shadow:0 14px 30px -18px rgba(10,10,10,.4)}
+.post .ph{display:flex;gap:8px;align-items:center;margin-bottom:8px}.post .ph>div{flex:1}
+.post .av{width:26px;height:26px;border-radius:50%;background:var(--ink);flex:none}
+.post .ph .sk{margin-top:0}.post .ph .sk.a{width:70px;background:#BDBDBD}.post .ph .sk.b{width:44px;margin-top:5px}
+.post .pimg{margin-top:10px;height:54px;border-radius:8px;background:var(--ink);display:grid;place-items:center}
+.post .pimg span{background:var(--lb);color:#0A0A0A;font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:999px}
+.post .pf{display:flex;align-items:center;gap:8px;margin-top:10px}.post .pf .sk{margin-top:0;width:64px}
+.avs{display:flex}.avs i{width:16px;height:16px;border-radius:50%;border:2px solid #fff;margin-left:-5px;background:var(--lb)}.avs i:first-child{margin-left:0;background:#BDBDBD}.avs i:nth-child(2){background:var(--ink)}
+.dm{width:80%;max-width:280px;display:grid;gap:8px}
+.dm .b{max-width:82%;padding:9px 12px;border-radius:14px;font-size:12.5px;font-weight:600;line-height:1.3}
+.dm .them{justify-self:start;background:#fff;border-bottom-left-radius:4px;box-shadow:0 8px 20px -14px rgba(10,10,10,.4)}
+.dm .them .sk{width:120px;margin-top:0}.dm .them .sk.s{width:80px;margin-top:5px}
+.dm .us{justify-self:end;background:var(--ink);color:#fff;border-bottom-right-radius:4px}
+.calm .dh{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:6px;font-size:10px;font-weight:700;color:#8A8A8A;text-align:center}
+.calm .g{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.calm .g i{height:27px;border-radius:6px;background:#F2F2F2;display:grid;place-items:center;font-size:9.5px;font-weight:700;color:#0A0A0A}
+.calm .g i.on{background:var(--lb)}.calm .g i.k{background:var(--ink);color:#fff}
+@media(max-width:900px){.inc2{grid-template-columns:1fr;max-width:520px;margin-left:auto;margin-right:auto}.stats2{grid-template-columns:1fr 1fr}.stats2>div:nth-child(2){border-right:0}.stats2>div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:640px){.hero.light{padding-top:22px}.hero.light h1{letter-spacing:-.015em;line-height:1.24}.stats2{margin-top:32px}.stats2>div{padding:18px 16px 20px}.stats2>div::before{left:16px}.stats2 .num{font-size:32px}.stats2 small{font-size:13.5px}.stats2 .src{margin-bottom:12px}.stats2 .src img{height:19px}.stage h3{font-size:20px}.stage .mock{height:158px}.stage ul{gap:9px}}
 </style>
 </head>
 <body>
 
 <header class="hero light">
   <div class="w">
-    <div class="presents">Timi Merivirta, founder of InLead</div>
-    <div class="qual"><span>For B2B founders</span> doing $10k+ a month, selling $10k+ deals</div>
-    <h1>We fill your calendar with B2B buyers who can pay <span class="hl g">$10k+</span>, just from <span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0A0A0A"/><path fill="#fff" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zM7.119 20.452H3.555V9h3.564v11.452z"/></svg><span class="hl">LinkedIn</span></span> content&nbsp;+&nbsp;DMs.</h1>
-    <p class="sub">Done for you. Cold prospects close like warm referrals.</p>
+    <h1>We fill your calendar with B2B buyers who will pay you <span class="hl g">$10k+</span>, just by using <span class="li"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0A0A0A"/><path fill="#fff" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zM7.119 20.452H3.555V9h3.564v11.452z"/></svg><span class="hl">LinkedIn</span></span> content&nbsp;+&nbsp;outreach.</h1>
+    <p class="sub"><b>100% done for you.</b> Guaranteed.</p>
     <div class="vsl"><div class="f"><iframe src="https://fast.wistia.net/embed/iframe/g0ftepra04?playerColor=8CC8FF&autoPlay=false" title="InLead VSL" allow="fullscreen" allowfullscreen></iframe></div></div>
     <div class="cta"><a class="btn" href="#apply">Book a call <i>→</i></a></div>
     <div class="seal-row"><svg class="seal" viewBox="0 0 120 120" aria-label="7-day money-back guarantee, no questions asked"><defs><path id="sc" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><circle cx="60" cy="60" r="58" fill="#8CC8FF"/><circle cx="60" cy="60" r="34" fill="none" stroke="rgba(0,0,0,.2)" stroke-width="1"/><text fill="#0A0A0A" font-family="Inter Tight,Inter,sans-serif" font-size="8.4" font-weight="700"><textPath href="#sc" textLength="284" lengthAdjust="spacing">MONEY-BACK GUARANTEE • NO QUESTIONS ASKED •</textPath></text><text x="60" y="62" text-anchor="middle" fill="#0A0A0A" font-family="Inter Tight,Inter,sans-serif" font-size="30" font-weight="800">7</text><text x="60" y="77" text-anchor="middle" fill="#0A0A0A" font-family="Inter,sans-serif" font-size="8.5" font-weight="600" letter-spacing="1.2">DAYS</text></svg><div class="t"><b>7&#8209;day money&#8209;back guarantee</b>No questions asked.</div></div>
     <div class="logos"><p>Trusted by 100+ B2B founders, including</p><div class="marq"><div class="track"><img src="img/logos/mailin.png" alt="MailIn"><img src="img/logos/surge.png" alt="Surge"><span class="sp" role="img" aria-label="ProfitPath" style="width:117px;background-position:-3px 0"></span><img src="img/logos/slightedge.png" alt="SlightEdge Inboxes"><img src="img/logos/flux.png" alt="Flux"><img src="img/logos/boostifai.png" alt="Boostifai"><span class="sp" role="img" aria-label="Sterling Vale" style="width:96px;background-position:-316px 0"></span><img src="img/logos/nubeam.png" alt="nuBeam Partners"><img src="img/logos/unicube.png" alt="Unicube" class=tall><span class="wm" role="img" aria-label="Oliver Creative House"><i>O</i>Oliver Creative House</span><span class="sp" role="img" aria-label="Emploai" style="width:121px;background-position:-156px 0"></span><span class="sp" role="img" aria-label="Borks" style="width:69px;background-position:-720px 0"></span><span class="sp" role="img" aria-label="IRC Advisors" style="width:44px;background-position:-640px 0"></span><span class="sp" role="img" aria-label="alza" style="width:87px;background-position:-828px 0"></span><span class="sp" role="img" aria-label="Eduardo Middleton" style="width:165px;background-position:-447px 0"></span><img src="img/logos/mailin.png" alt="" aria-hidden="true"><img src="img/logos/surge.png" alt="" aria-hidden="true"><span class="sp" aria-hidden="true" data-n="ProfitPath" style="width:117px;background-position:-3px 0"></span><img src="img/logos/slightedge.png" alt="" aria-hidden="true"><img src="img/logos/flux.png" alt="" aria-hidden="true"><img src="img/logos/boostifai.png" alt="" aria-hidden="true"><span class="sp" aria-hidden="true" data-n="Sterling Vale" style="width:96px;background-position:-316px 0"></span><img src="img/logos/nubeam.png" alt="" aria-hidden="true"><img src="img/logos/unicube.png" alt="" aria-hidden="true" class=tall><span class="wm" aria-hidden="true" data-n="Oliver Creative House"><i>O</i>Oliver Creative House</span><span class="sp" aria-hidden="true" data-n="Emploai" style="width:121px;background-position:-156px 0"></span><span class="sp" aria-hidden="true" data-n="Borks" style="width:69px;background-position:-720px 0"></span><span class="sp" aria-hidden="true" data-n="IRC Advisors" style="width:44px;background-position:-640px 0"></span><span class="sp" aria-hidden="true" data-n="alza" style="width:87px;background-position:-828px 0"></span><span class="sp" aria-hidden="true" data-n="Eduardo Middleton" style="width:165px;background-position:-447px 0"></span></div></div></div>
-    <div class="stats">
-      <div><span class="num">$300k+</span><small>Surge, from LinkedIn in 2 months</small></div>
-      <div><span class="num">200+</span><small>MailIn demos. Then acquired</small></div>
-      <div><span class="num">~5,000</span><small>calls booked for clients</small></div>
-      <div><span class="num">100+</span><small>B2B clients, 40+ industries</small></div>
+    <div class="stats2">
+      <div><div class="src"><img src="img/logos/surge.png" alt="Surge"></div><span class="num">$300k+</span><small>from LinkedIn in 2 months</small></div>
+      <div><div class="src"><img src="img/logos/mailin.png" alt="MailIn"></div><span class="num">200+</span><small>demos booked. Then acquired</small></div>
+      <div><div class="src"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3" fill="none" stroke="#0A0A0A" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/><path d="M9 14.5l2 2 4-4" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div><span class="num">~5,000</span><small>meetings booked for clients</small></div>
+      <div><div class="src"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.5" fill="none" stroke="#0A0A0A" stroke-width="2"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/><path d="M16 4.6a3.5 3.5 0 0 1 0 7.8M18.2 14.8c1.8.8 3 2.6 3.3 5.2" fill="none" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round"/></svg></span></div><span class="num">100+</span><small>B2B clients, 40+ industries</small></div>
     </div>
   </div>
 </header>
@@ -387,16 +428,22 @@ footer{padding:34px 0 100px;font-size:12px;color:#6B6B6B;text-align:center;line-
   <div class="w">
     <div class="kicker">What's included</div>
     <h2>One price. <span class="hl">Everything</span> done for you.</h2>
-    <div class="inc">
-      <div><span class="n">01</span><h3>Profile rebuilt in week 1</h3></div>
-      <div><span class="n">02</span><h3>Daily content in your voice</h3></div>
-      <div><span class="n">03</span><h3>Lead magnets that pull comments</h3></div>
-      <div><span class="n">04</span><h3>Dream clients, picked by name</h3></div>
-      <div><span class="n">05</span><h3>3 extra LinkedIn accounts</h3></div>
-      <div><span class="n">06</span><h3>Hyper-personalized DMs</h3></div>
-      <div><span class="n">07</span><h3>A warm caller on every opt-in</h3></div>
-      <div><span class="n">08</span><h3>Every reply handled</h3></div>
-      <div><span class="n">09</span><h3>Every tool paid by us</h3></div>
+    <div class="inc2">
+      <div class="stage">
+        <div class="mock" aria-hidden="true"><div class="post"><div class="ph"><i class="av"></i><div><i class="sk a"></i><i class="sk b"></i></div></div><i class="sk"></i><i class="sk s"></i><div class="pimg"><span>Comment "GUIDE"</span></div><div class="pf"><span class="avs"><i></i><i></i><i></i></span><i class="sk c"></i></div></div></div>
+        <h3><span>1</span>Get seen</h3>
+        <ul><li>Profile rebuilt in week 1</li><li>Daily content in your voice</li><li>Lead magnets that pull comments</li></ul>
+      </div>
+      <div class="stage">
+        <div class="mock" aria-hidden="true"><div class="dm"><div class="b them"><i class="sk"></i><i class="sk s"></i></div><div class="b us">Tue 2pm or Wed 10am?</div><div class="b them">Tuesday works.</div></div></div>
+        <h3><span>2</span>Start conversations</h3>
+        <ul><li>Dream clients, picked by name</li><li>3 extra LinkedIn accounts</li><li>Hyper-personalized DMs</li></ul>
+      </div>
+      <div class="stage">
+        <div class="mock" aria-hidden="true"><div class="calm"><div class="dh"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div><div class="g"><i class="on">Call</i><i class=""></i><i class="on">Call</i><i class=""></i><i class="on">Call</i><i class=""></i><i class="on">Call</i><i class="k">$10k+</i><i class="on">Call</i><i class=""></i><i class="on">Call</i><i class=""></i><i class="on">Call</i><i class=""></i><i class="on">Call</i></div></div></div>
+        <h3><span>3</span>Book the calls</h3>
+        <ul><li>A warm caller on every opt-in</li><li>Every reply handled</li><li>Every tool paid by us</li></ul>
+      </div>
     </div>
     <div class="cta"><a class="btn" href="#apply">Book a call <i>→</i></a><small>Everything installed in 7 days.</small></div>
   </div>
