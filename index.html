@@ -605,7 +605,7 @@ footer{padding:34px 0 100px;font-size:12px;color:#6B6B6B;text-align:center;line-
 (function(){
   var qa=document.getElementById('qa'),qs=qa.querySelectorAll('.q'),bars=qa.querySelectorAll('.prog i'),meta=qa.querySelector('.meta'),inv=false;
   function show(n){qs.forEach(function(q){q.classList.toggle('on',q.dataset.q==String(n))});bars.forEach(function(b,i){b.classList.toggle('on',n>i)});
-    if(n===4){var f=qa.querySelector('.cal iframe');if(!f.getAttribute('src'))f.src=f.dataset.src;meta.style.display='none';
+    if(n===4){var f=qa.querySelector('.cal iframe');if(!f.getAttribute('src')){var u=f.dataset.src,q=location.search;f.src=u+(q?(u.indexOf('?')>-1?'&'+q.slice(1):q):'');}meta.style.display='none';
       if(inv){qa.querySelector('.cal h3').textContent='Pick a time that works for all of you.';qa.querySelector('.invnote').style.display='block'}}
     if(n===0){qa.querySelector('.prog').style.display='none'}}
   qa.querySelectorAll('.opts button').forEach(function(b){b.addEventListener('click',function(){
