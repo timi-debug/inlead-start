@@ -194,6 +194,7 @@ h2 .serif{color:var(--ink)}.dark h2 .serif{color:#fff}
 .fit .y li:before{content:"✓";flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--lb);color:#0A0A0A;font-size:12px;font-weight:700}
 .fit .n li:before{content:"×";flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#F0F0F0;color:#8A8A8A;font-size:14px;font-weight:700}
 
+.apply.tf{padding:14px}.apply.tf .tfw{width:100%;height:580px;border-radius:14px;overflow:hidden}@media(max-width:640px){.apply.tf{padding:10px}.apply.tf .tfw{height:540px}}
 .apply{max-width:760px;margin:44px auto 0;background:#fff;color:var(--ink);border-radius:24px;padding:40px;text-align:left}
 .prog{display:flex;gap:6px;margin-bottom:26px}.prog i{flex:1;height:4px;border-radius:4px;background:#E8E8E8}.prog i.on{background:#0A0A0A}
 .q{display:none}.q.on{display:block}
@@ -400,6 +401,11 @@ footer{padding:34px 0 100px;font-size:12px;color:#6B6B6B;text-align:center;line-
 .xpill span:last-child{text-wrap:balance}
 :root{--xbg:#B3122E;--xtag:#146B3A;--xpbg:#B3122E;--xpbd:transparent}
 </style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2384131908763578');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2384131908763578&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 
@@ -555,22 +561,12 @@ footer{padding:34px 0 100px;font-size:12px;color:#6B6B6B;text-align:center;line-
 <section class="dark" id="apply" style="text-align:center">
   <div class="w">
     <div class="kicker">Book a call</div>
-    <h2 style="margin:0 auto">3 quick questions. <span class="serif">Then pick a time.</span></h2>
+    <h2 style="margin:0 auto">A few quick questions. <span class="serif">Then pick a time.</span></h2>
     <p class="lede" style="margin:16px auto 0;color:var(--td)">30 minutes. Your plan, not a pitch.</p>
     <div class="xpill"><span class="xtag"><svg class="sf" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 3 3-3M9 20l3-3 3 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Christmas offer</span><span>Try us risk free. Every cent back within 7&nbsp;days. <b>Ends Dec&nbsp;23.</b></span></div>
 
-    <div class="apply" id="qa">
-      <div class="prog"><i class="on"></i><i></i><i></i></div>
-      <div class="q on" data-q="1"><h3>What's your monthly revenue?</h3><p class="hint">Roughly is fine.</p><div class="opts">
-        <button data-v="no">Under $10k a month</button><button data-v="ok">$10k to $30k a month</button><button data-v="ok">$30k to $100k a month</button><button data-v="ok">$100k+ a month</button></div></div>
-      <div class="q" data-q="2"><h3>What's your typical deal size?</h3><p class="hint">What one client pays you.</p><div class="opts">
-        <button data-v="no">Under $5k</button><button data-v="ok">$5k to $10k</button><button data-v="ok">$10k to $50k</button><button data-v="ok">$50k+</button></div></div>
-      <div class="q" data-q="3"><h3>Who has to say yes before you start?</h3><p class="hint">Count everyone. A co-founder, a partner, a board, a CFO.</p><div class="opts">
-        <button data-v="ok">Only me</button><button data-v="inv">Me and a co-founder or partner</button><button data-v="inv">Me and my team or board</button><button data-v="inv">Someone else makes the final call</button></div></div>
-      <div class="q inv" data-q="5"><h3>Bring them on the call.</h3><p class="hint">Everyone who has to say yes needs to hear the plan first-hand. Pick a time that works for all of you, then forward them the calendar invite.</p><div class="opts">
-        <button data-v="go">Got it, I'll invite them</button></div></div>
-      <div class="q cal" data-q="4"><h3 style="margin-bottom:14px">You're a fit. Pick a time.</h3><p class="invnote">After you book, forward the invite to everyone who has to say yes.</p><iframe data-src="https://api.leadconnectorhq.com/widget/bookings/timi-merivirta-calendar" title="Book a call with Timi"></iframe></div>
-      <div class="q nofit" data-q="0"><h3>We're probably not the right fit yet.</h3><p>We only work with B2B founders doing $10k+ a month and selling deals big enough for a sales call. If that changes, come back. We'd love to talk then.</p></div>
+    <div class="apply tf" id="qa">
+      <div class="tfw" data-tf-widget="IuK1Nzpz" data-tf-medium="snippet" data-tf-redirect-target="_top" data-tf-transitive-search-params="utm_source,utm_medium,utm_campaign,utm_content,fbclid" data-tf-iframe-props="title=Book a call with Timi"></div>
       <div class="meta"><span>✓ 30 minutes</span><span>✓ Your plan, not a pitch deck</span><span>✓ 3 new clients a month</span></div>
     </div>
   </div>
@@ -602,19 +598,10 @@ footer{padding:34px 0 100px;font-size:12px;color:#6B6B6B;text-align:center;line-
 
 
 <script>
-(function(){
-  var qa=document.getElementById('qa'),qs=qa.querySelectorAll('.q'),bars=qa.querySelectorAll('.prog i'),meta=qa.querySelector('.meta'),inv=false;
-  function show(n){qs.forEach(function(q){q.classList.toggle('on',q.dataset.q==String(n))});bars.forEach(function(b,i){b.classList.toggle('on',n>i)});
-    if(n===4){var f=qa.querySelector('.cal iframe');if(!f.getAttribute('src')){var u=f.dataset.src,q=location.search;f.src=u+(q?(u.indexOf('?')>-1?'&'+q.slice(1):q):'');}meta.style.display='none';
-      if(inv){qa.querySelector('.cal h3').textContent='Pick a time that works for all of you.';qa.querySelector('.invnote').style.display='block'}}
-    if(n===0){qa.querySelector('.prog').style.display='none'}}
-  qa.querySelectorAll('.opts button').forEach(function(b){b.addEventListener('click',function(){
-    if(b.dataset.v==='no'){show(0);return}
-    if(b.dataset.v==='inv'){inv=true;show(5);return}
-    if(b.dataset.v==='go'){show(4);return}
-    show(+b.closest('.q').dataset.q+1)})});
-})();
+// Keep the ad click's URL params (utm_*, fbclid, ...) so /book/ can pass them to the GHL calendar after the Typeform.
+(function(){try{var q=location.search.slice(1);if(q)localStorage.setItem('inl_q',q)}catch(e){}})();
 </script>
+<script src="https://embed.typeform.com/next/embed.js" async></script>
 <script>
 (function(){var m=document.querySelector('.marq');if(!m)return;
   if(!('IntersectionObserver' in window)){m.classList.add('run');return}
