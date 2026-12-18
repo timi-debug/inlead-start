@@ -1,6 +1,4 @@
 <!DOCTYPE html>
-<!-- Live 17 Dec for the gate test (Timi OK), not linked from the start page yet. Typeform IuK1Nzpz "Book" ending redirects here.
-     Only people the Typeform marks as a fit land here, so a booking on this page = a qualified booking. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -24,6 +22,12 @@ h1{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;letter-spaci
 .cal{margin-top:28px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .cal iframe{width:100%;height:760px;border:0;display:block}
 </style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2384131908763578');fbq('track','PageView');
+if(new URLSearchParams(location.search).get('email')){fbq('track','Lead')}
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2384131908763578&ev=PageView&noscript=1"></noscript>
 </head>
 <body>
 <div class="top"><a class="logo" href="https://start.inleadagency.com">In<b>Lead</b></a></div>
@@ -37,18 +41,13 @@ h1{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;letter-spaci
 <script>
 (function(){
   var q=new URLSearchParams(location.search);
-  // Same calendar as the live page today. Swap for the qualified-only calendar if Timi makes one in GHL.
   var base='https://api.leadconnectorhq.com/widget/bookings/timi-merivirta-calendar';
   var pre=new URLSearchParams();
-  ['first_name','email','phone'].forEach(function(k){var v=q.get(k);if(v)pre.set(k,v)}); // GHL prefill: check it fills the form
+  try{var saved=localStorage.getItem('inl_q');if(saved)new URLSearchParams(saved).forEach(function(v,k){pre.set(k,v)})}catch(e){}
+  ['first_name','email','phone'].forEach(function(k){var v=q.get(k);if(v)pre.set(k,v)});
   document.getElementById('cal').src=base+(pre.toString()?'?'+pre.toString():'');
   var d=q.get('decide');
   if(d&&d!=='Only me'){document.getElementById('inv').style.display='block';document.querySelector('h1').textContent='Pick a time that works for all of you.'}
-  // QUALIFIED BOOKING EVENT (off until Timi OKs the conversion change and gives the pixel ID).
-  // GHL's widget posts a message when a booking completes; check the exact name in GHL before switching on.
-  // window.addEventListener('message',function(e){
-  //   if(Array.isArray(e.data)&&e.data[0]==='msgsndr-booking-complete'&&window.fbq){fbq('trackCustom','QualifiedBooking')}
-  // });
 })();
 </script>
 </body>
